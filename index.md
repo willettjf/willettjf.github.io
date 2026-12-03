@@ -47,9 +47,7 @@ beyond relational mediation: Proposing the Leadership Communication Process Mode
 
 **Willett, J. F.**, LaGree, D., Shin, H., Houston, J. B., & Duffy, M. (2026). The role of leader communication in fostering respectful workplace culture and increasing employee engagement and well-being. *International Journal of Business Communication*, *63*(2), 361–385. <a href="https://doi.org/10.1177/23294884231195614">https://doi.org/10.1177/23294884231195614</a>
 
-**Willett, J. F.**, LaGree, D., Warner, B. R., Houston, J. B., & Duffy, M. (2026). Flourishing with flexibility: Leader communicative support of flexible work arrangements (FWA) enhances employee engagement and well-being. *International Journal of Business Communication*, *63*(3), 1105–1128. <a href="https://doi.org/10.1177/23294884241291531">https://doi.org/10.1177/23294884241291531</a>
-
-<a href="/assets/files/Willett-et-al-2026-flexible-work-accepted-manuscript.pdf">Accepted Version PDF</a>
+**Willett, J. F.**, LaGree, D., Warner, B. R., Houston, J. B., & Duffy, M. (2026). Flourishing with flexibility: Leader communicative support of flexible work arrangements (FWA) enhances employee engagement and well-being. *International Journal of Business Communication*, *63*(3), 1105–1128. <a href="https://doi.org/10.1177/23294884241291531">https://doi.org/10.1177/23294884241291531</a> (<a href="/assets/files/Willett-et-al-2026-flexible-work-accepted-manuscript.pdf">Accepted Version PDF</a>)
 
 **Willett, J. F.**, Rodgers S., Stemmle, J. (2024). Seeking the public health angle in Missouri newspaper coverage of the opioid crisis. *Newspaper Research Journal*, *45*(3), 311-331. <a href="https://doi.org/10.1177/07395329241255158">https://doi.org/10.1177/07395329241255158</a>
 
