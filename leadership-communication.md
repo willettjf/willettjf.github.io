@@ -95,6 +95,6 @@ Tyler, T. R., & Blader, S. L. (2002). Autonomous vs. comparative status: Must we
 
 Van Quaquebeke, N., & Felps, W. (2018). Respectful inquiry: A motivational account of leading through asking questions and listening. _The Academy of Management Review_, _43_(1), 5–27. <https://doi.org/10.5465/amr.2014.0537>
 
-Willett, J. F., LaGree, D., Shin, H., Houston, J. B., & Duffy, M. (2026). The role of leader communication in fostering respectful workplace culture and increasing employee engagement and well-being. _International Journal of Business Communication_, _63_(2), 361–385. <https://doi.org/10.1177/23294884231195614>
+Willett, J. F., LaGree, D., Shin, H., Houston, J. B., & Duffy, M. (2026). The role of leader communication in fostering respectful workplace culture and increasing employee engagement and well-being. _International Journal of Business Communication_, _63_(2), 361–385. <https://doi.org/10.1177/23294884231195614> ([Accepted Version PDF](https://willettjf.com/assets/files/Willett-et-al-2026-leader-communication-respect-accepted-manuscript.pdf))
 
 Willett, J. F., Shin, H., Houston, J. B., & Duffy, M. (2026). Leadership communication beyond relational mediation: Proposing the Leadership Communication Process Model. _International Journal of Business Communication_. Advance online publication. <https://doi.org/10.1177/23294884261479726>
