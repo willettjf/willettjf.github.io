@@ -9,7 +9,9 @@ I am an Associate Teaching Professor in the Master of Health Administration prog
 
 My teaching and research focus on two connected questions: How can leaders communicate in ways that help people thrive at work? And how can health organizations communicate more ethically and effectively with the publics they serve?
 
-On the first, my research consistently finds that everyday leadership communication is positively associated with employee well-being and retention. How leaders communicate influences whether people feel respected, stay engaged, and do their best work. On the second, I examine how healthcare organizations use patient success stories as strategic assets, and how audiences respond to a story's evidence and structure in distinct ways. Because healthcare is hard for consumers to evaluate, how organizations tell stories can have an outsize influence on consumer health decisions.
+On the first, my research consistently finds that everyday leadership communication is positively associated with employee well-being and retention. How leaders communicate influences whether people feel respected, stay engaged, and do their best work. Plain-language primer: [What is leadership communication?](https://willettjf.com/leadership-communication/)
+
+On the second, I examine how healthcare organizations use patient success stories as strategic assets, and how audiences respond to a story's evidence and structure in distinct ways. Because healthcare is hard for consumers to evaluate, how organizations tell stories can have an outsize influence on consumer health decisions.
 
 My goal is to turn that research into practice: healthier, more respectful organizations, and health communication that earns the public's trust.
 
@@ -41,8 +43,7 @@ Strategic communication leadership course focused on marketing, multi-media stor
 Ndone, J., **Willett, J. F.**, Flaker, L., Bergstrom, A., Capizzo, L., Jin, Y., & Duffy, M. (2026). Moral courage vs. Moral deference: Ethical leadership and employee outcomes during AI-assisted internal crises. *International Journal of Strategic Communication*. Advance online publication. <a href="https://doi.org/10.1080/1553118X.2026.2740046">https://doi.org/10.1080/1553118X.2026.2740046</a>
 
 **Willett, J. F.**, Shin, H., Houston, J. B., & Duffy, M. (2026). Leadership communication
-beyond relational mediation: Proposing the Leadership Communication Process Model. *International Journal of Business Communication*. Advance online publication. <a href="https://doi.org/10.1177/23294884261479726">https://doi.org/10.1177/23294884261479726</a><br>
-Plain-language primer: <a href="/leadership-communication/">What is leadership communication?</a>
+beyond relational mediation: Proposing the Leadership Communication Process Model. *International Journal of Business Communication*. Advance online publication. <a href="https://doi.org/10.1177/23294884261479726">https://doi.org/10.1177/23294884261479726</a>
 
 **Willett, J. F.**, LaGree, D., Shin, H., Houston, J. B., & Duffy, M. (2026). The role of leader communication in fostering respectful workplace culture and increasing employee engagement and well-being. *International Journal of Business Communication*, *63*(2), 361–385. <a href="https://doi.org/10.1177/23294884231195614">https://doi.org/10.1177/23294884231195614</a>
 
