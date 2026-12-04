@@ -1,6 +1,6 @@
 ---
 layout: article
-title: "What is Leadership Communication?"
+title: "What Is Leadership Communication?"
 subtitle: "The role of leadership communication in workplace respect, employee well-being and engagement, and retention"
 description: "What leadership communication is, and what two studies of U.S. employees show about its links to respect, well-being, engagement, and retention."
 date: 2026-12-03
