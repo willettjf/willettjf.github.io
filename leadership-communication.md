@@ -18,9 +18,9 @@ Leadership is the process of helping people work together toward a shared goal. 
 
 In our research, we measure leadership communication through the perceived leadership communication questionnaire (PLCQ; Schneider et al., 2015). The PLCQ includes items such as:
 
-1. "My supervisor is sensitive to the needs of others"
-2. "My supervisor and I can speak openly with each other"
-3. "I am content with the way my communication with my supervisor is going"
+1. “My supervisor and I can speak openly with each other”
+2. “Especially when problems arise, my supervisor and I talk to each other even more intensively in order to solve the problems”
+3. “My supervisor and I share an understanding of how we would like to achieve our goals”
 
 ## Why is leadership communication important?
 
